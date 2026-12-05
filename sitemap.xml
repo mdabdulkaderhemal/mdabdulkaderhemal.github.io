@@ -1,9 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://mdabdulkaderhemal.github.io/</loc>
-    <lastmod>2026-08-31</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-05</lastmod>
+    <image:image><image:loc>https://mdabdulkaderhemal.github.io/md-abdul-kader-hemal-4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mdabdulkaderhemal.github.io/md-abdul-kader-hemal-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mdabdulkaderhemal.github.io/md-abdul-kader-hemal-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mdabdulkaderhemal.github.io/md-abdul-kader-hemal-3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mdabdulkaderhemal.github.io/md-abdul-kader-hemal-5.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mdabdulkaderhemal.github.io/photo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mdabdulkaderhemal.github.io/og-image.jpg</image:loc></image:image>
   </url>
 </urlset>

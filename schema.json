@@ -1,21 +1,99 @@
 {
   "@context": "https://schema.org",
   "@type": "Person",
+  "@id": "https://mdabdulkaderhemal.github.io/#person",
   "name": "Md Abdul Kader Hemal",
-  "alternateName": ["Abdul Kader Hemal", "Hemal"],
-  "description": "Engineering student from Dhaka, Bangladesh, passionate about technology and innovation.",
-  "image": "https://mdabdulkaderhemal.github.io/photo.jpg",
+  "alternateName": [
+    "Md. Abdul Kader Hemal",
+    "Abdul Kader Hemal",
+    "Abdul Kader Himel",
+    "Md Abdul Kader Himel",
+    "Hemal",
+    "মোঃ আবদুল কাদের হিমেল",
+    "আবদুল কাদের হিমেল"
+  ],
+  "givenName": "Abdul Kader",
+  "familyName": "Hemal",
+  "gender": "Male",
+  "nationality": {
+    "@type": "Country",
+    "name": "Bangladesh"
+  },
+  "description": "B.Sc. in Electrical and Electronic Engineering from the University of Dhaka. Control systems researcher (PID, adaptive, fuzzy logic and sliding mode control for electric vehicles), tutor and IEEE member from Dhaka, Bangladesh.",
   "url": "https://mdabdulkaderhemal.github.io/",
-  "jobTitle": "Engineering Student",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Dhaka",
-    "addressCountry": "BD"
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://mdabdulkaderhemal.github.io/md-abdul-kader-hemal-4.jpg",
+    "caption": "Md Abdul Kader Hemal"
+  },
+  "jobTitle": "Electrical & Electronic Engineer",
+  "email": "mailto:mdabdulkaderhemal@gmail.com",
+  "alumniOf": [
+    {
+      "@type": "CollegeOrUniversity",
+      "name": "University of Dhaka",
+      "url": "https://www.du.ac.bd/"
+    },
+    {
+      "@type": "CollegeOrUniversity",
+      "name": "Dhaka College"
+    },
+    {
+      "@type": "HighSchool",
+      "name": "A.K High School, Dania, Dhaka"
+    }
+  ],
+  "hasCredential": {
+    "@type": "EducationalOccupationalCredential",
+    "credentialCategory": "degree",
+    "name": "Bachelor of Science in Electrical and Electronic Engineering",
+    "recognizedBy": {
+      "@type": "CollegeOrUniversity",
+      "name": "University of Dhaka"
+    }
+  },
+  "memberOf": {
+    "@type": "Organization",
+    "name": "IEEE",
+    "url": "https://www.ieee.org/"
+  },
+  "knowsAbout": [
+    "Electrical and Electronic Engineering",
+    "Control Systems",
+    "PID Control",
+    "Adaptive Control",
+    "Fuzzy Logic Control",
+    "Sliding Mode Control",
+    "Electric Vehicles",
+    "PMDC Motor",
+    "Power Electronics",
+    "MATLAB",
+    "Simulink",
+    "Python",
+    "LaTeX",
+    "Physics",
+    "Mathematics"
+  ],
+  "knowsLanguage": [
+    "English",
+    "Bengali"
+  ],
+  "homeLocation": {
+    "@type": "Place",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Dhaka",
+      "addressCountry": "BD"
+    }
   },
   "sameAs": [
-    "https://www.facebook.com/himel.vevos",
-    "https://www.instagram.com/himel_vevos",
+    "https://mdabdulkader.bd/",
     "https://www.linkedin.com/in/mdabdulkaderhemal/",
-    "https://www.facebook.com/abdulkaderhemal"
+    "https://www.facebook.com/himel.vevos",
+    "https://www.facebook.com/abdulkaderhemal",
+    "https://www.instagram.com/himel_vevos",
+    "https://medium.com/@mdabdulkaderhemal",
+    "https://about.me/mdabdulkaderhemal",
+    "https://github.com/mdabdulkaderhemal"
   ]
 }
